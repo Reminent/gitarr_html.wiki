@@ -1,1 +1,1 @@
-Information om hur vi kommer använda github
+Information om hur vi kommer använda github, se workflow på sidan för step-by-step instruktioner.
