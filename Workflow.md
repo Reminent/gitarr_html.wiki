@@ -6,7 +6,7 @@ gå tillbaka till huvudsidan. Där finns en drop down meny som heter "Branch" d�
 
 Steg 3:
 Öppna netbeans. Gå in på Team menyn och välj Git->Clone.
-på första sidan måste du skriva "Repository URL" och "Clone into". repository url får du från github projektets huvudsida, där finns en HTTPS drop down meny och bredvid den är adressen.
+på första sidan måste du skriva "Repository URL" och "Clone into". repository url får du från github projektets huvudsida, där finns en HTTPS drop down meny och bredvid den är adressen. Använd sedan ditt github användarnamn och lösen för User och Password.
 Clone into är vart du vill spara projektet på din dator. 
 Nästa sida väljer du vilka branches du vill ladda ned. det borde räcka med den branch du just skapade.
 På sista sidan behöver du inte ändra något, bara klicka Finish.
